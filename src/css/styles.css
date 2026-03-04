@@ -1,0 +1,124 @@
+:root {
+  --max-width: 900px;
+  --accent: #2b6cb0;
+  --footer-height: 60px
+}
+
+* {
+  box-sizing: border-box
+}
+
+html,
+body {
+  height: 100%
+}
+
+body {
+  font-family: Segoe UI, Arial, sans-serif;
+  margin: 0;
+  color: #222;
+  line-height: 1.5;
+  min-height: 100vh;
+  position: relative;
+  padding-bottom: var(--footer-height)
+}
+
+header {
+  background: var(--accent);
+  color: #fff;
+  padding: 1rem
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.4rem
+}
+
+nav {
+  margin-top: .5rem;
+  position: sticky;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 1rem
+}
+
+main.center {
+  max-width: var(--max-width);
+  margin: 2rem auto;
+  padding: 1rem;
+  /* Liten fulfix  */
+  min-height: calc(100vh - var(--footer-height) - 65px )
+}
+
+.places-list {
+  padding-left: 1rem
+}
+
+/* Footer sitter absolut längst ned på skärmen */
+footer {
+  background: #f2f2f2;
+  padding: 1rem;
+  text-align: center;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--footer-height);
+  display: flex;
+  align-items: center;
+  justify-content: center
+}
+
+
+/* Sido-bilder: rör sig med sidan (inte fixerade) och ligger i flödet */
+.side-img {
+  position: relative;
+  width: 18vw;
+  max-width: 260px;
+  opacity: 0.95;
+  z-index: 0;
+  margin: 1rem
+}
+
+.side-img.left {
+  float: left;
+  margin-right: 1rem
+}
+
+.side-img.right {
+  float: right;
+  margin-left: 1rem
+}
+
+
+.content-wrapper {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 6px
+}
+
+/* Responsive: ta bort sidobilderna på små skärmar */
+@media (max-width:900px) {
+  .side-img {
+    display: none
+  }
+
+  .content-wrapper {
+    padding: 1rem
+  }
+}
+
+.place-meta h2 {
+  margin-top: 0
+}
+
+.img-caption {
+  font-size: .9rem;
+  color: #555;
+  margin-top: .25rem
+}
