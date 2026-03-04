@@ -53,6 +53,7 @@ main.center {
   min-height: calc(100vh - var(--footer-height) - 65px )
 }
 
+/* En liten kommentar */
 .places-list {
   padding-left: 1rem
 }
